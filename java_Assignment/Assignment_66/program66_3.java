@@ -1,7 +1,7 @@
 // 3. Write a program which accept one number and position from user and on
 // that bit. Return modified number.
 
-import java.util.*;
+import java.util.*; 
 
 class CheckBit
 {
