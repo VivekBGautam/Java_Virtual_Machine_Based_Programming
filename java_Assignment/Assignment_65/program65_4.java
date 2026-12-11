@@ -2,7 +2,7 @@
 // 10th bit of that number. Return modified number.
 // Page
 
-import java.util.*;
+import java.util.*; 
 
 class CheckBit
 {
