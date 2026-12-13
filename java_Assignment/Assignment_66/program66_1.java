@@ -4,7 +4,7 @@
 
 import java.util.*; 
 
-class CheckBit
+class CheckBit 
 {
     boolean ChkBit(int iNo,int iPos)
     {
