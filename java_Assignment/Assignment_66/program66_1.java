@@ -2,7 +2,7 @@
 // check whether bit at that position is on or off. If bit is one return TURE
 // otherwise return FALSE.
 
-import java.util.*;
+import java.util.*; 
 
 class CheckBit
 {
